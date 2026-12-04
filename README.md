@@ -2,7 +2,7 @@
 
 A fast-paced colour game programmed in Processing, based on the Stroop effect, and my first ever coding project!
 
-Click **[here](https://josephpri.github.io/Color-Game/)** to play it in the browser (via GitHub Pages).
+Click **[here](https://josephpri.github.io/Color-Tone/)** to play it in the browser (via GitHub Pages).
 
 <p align="center">
   <img src="docs/screenshots/gameplay.gif" alt="Gameplay" width="400">
