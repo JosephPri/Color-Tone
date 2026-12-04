@@ -1,6 +1,6 @@
 # Color Tone
 
-A fast-paced colour game programmed in Processing, based on the Stroop effect, and my first ever coding project!
+Fast-paced colour game programmed in Processing, based on the Stroop effect, and my first ever coding project!
 
 Click **[here](https://josephpri.github.io/Color-Tone/)** to play it in the browser (via GitHub Pages).
 
